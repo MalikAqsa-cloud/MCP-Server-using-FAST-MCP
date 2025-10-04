@@ -1,0 +1,121 @@
+[
+  {
+    "timestamp": "2025-10-04T11:47:23.763243",
+    "operation": "mcp_tool_call",
+    "tool_name": "list_tasks",
+    "prompt": null,
+    "success": true,
+    "result": {
+      "total_tasks": 5,
+      "tasks": [
+        {
+          "id": 1,
+          "title": "Implement user authentication",
+          "description": "Add JWT-based authentication to the API",
+          "status": "pending",
+          "priority": "high",
+          "assigned_to": "developer1",
+          "created_at": "2024-01-15T10:00:00Z",
+          "due_date": "2024-01-20T17:00:00Z"
+        },
+        {
+          "id": 2,
+          "title": "Design database schema",
+          "description": "Create ERD and implement database tables",
+          "status": "in_progress",
+          "priority": "medium",
+          "assigned_to": "developer2",
+          "created_at": "2024-01-14T09:30:00Z",
+          "due_date": "2024-01-18T17:00:00Z"
+        },
+        {
+          "id": 3,
+          "title": "Write API documentation",
+          "description": "Create comprehensive API docs with examples",
+          "status": "completed",
+          "priority": "low",
+          "assigned_to": "developer3",
+          "created_at": "2024-01-10T14:20:00Z",
+          "due_date": "2024-01-15T17:00:00Z"
+        },
+        {
+          "id": 4,
+          "title": "Setup CI/CD pipeline",
+          "description": "Configure GitHub Actions for automated testing and deployment",
+          "status": "pending",
+          "priority": "high",
+          "assigned_to": "devops1",
+          "created_at": "2024-01-16T11:15:00Z",
+          "due_date": "2024-01-22T17:00:00Z"
+        },
+        {
+          "id": 5,
+          "title": "Performance optimization",
+          "description": "Optimize database queries and API response times",
+          "status": "pending",
+          "priority": "medium",
+          "assigned_to": "developer1",
+          "created_at": "2024-01-17T08:45:00Z",
+          "due_date": "2024-01-25T17:00:00Z"
+        }
+      ],
+      "filter_applied": null
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2025-10-04T11:47:27.981141",
+    "operation": "mcp_tool_call",
+    "tool_name": "create_task",
+    "prompt": null,
+    "success": true,
+    "result": {
+      "success": true,
+      "task": {
+        "id": 6,
+        "title": "Test Task",
+        "description": "Testing the MCP server",
+        "status": "pending",
+        "priority": "high",
+        "assigned_to": null,
+        "created_at": "2025-10-04T11:47:27.981503",
+        "due_date": null
+      },
+      "message": "Task created successfully"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2025-10-04T11:47:31.635462",
+    "operation": "gemini_call",
+    "tool_name": null,
+    "prompt": "What are the benefits of using FastAPI for building APIs?",
+    "success": true,
+    "result": {
+      "response": "FastAPI is a modern, high-performance web framework for building APIs with Python. Here are some of its key benefits:\n\n*   **High Performance:** FastAPI is one of the fastest Python frameworks available, with performance comparable to that of Node.js and Go. This is achieved through its use of `asyncio` and the underlying Starlette and Pydantic libraries.\n\n*   **Fast to Code:** The framework is designed for speed of development. It's intuitive to use, and its reliance on Python type hints reduces the amount of code you need to write.\n\n*   **Automatic Documentation:** FastAPI automatically generates interactive API documentation (using Swagger UI and ReDoc) from your code. This makes it easy to test and share your APIs.\n\n*   **Data Validation:** It uses Pydantic for data validation, which helps to prevent errors and ensure that your API receives the data it expects.\n\n*   **Type Hints and Editor Support:** The use of Python type hints provides excellent editor support, with features like autocompletion and type checking, which can significantly improve developer productivity.\n\n*   **Asynchronous:** It supports asynchronous code out of the box, which is ideal for I/O-bound tasks and for building highly concurrent applications.\n\nIn short, FastAPI helps you build robust, high-performance APIs quickly and with less code."
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2025-10-04T11:48:28.588682",
+    "operation": "mcp_tool_call",
+    "tool_name": "get_task_statistics",
+    "prompt": null,
+    "success": true,
+    "result": {
+      "total_tasks": 6,
+      "status_distribution": {
+        "pending": 4,
+        "in_progress": 1,
+        "completed": 1
+      },
+      "priority_distribution": {
+        "high": 3,
+        "medium": 2,
+        "low": 1
+      },
+      "completion_rate": 16.67
+    },
+    "error": null
+  }
+]
